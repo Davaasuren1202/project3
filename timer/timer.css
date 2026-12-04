@@ -1,0 +1,67 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(240, 233, 233);
+  font-family: "Courier New", Courier, monospace;
+}
+.worldTime {
+  text-align: center;
+  font-size: 24px;
+  border-bottom: 1px solid rgb(100, 246, 197);
+  box-shadow: 0 0 10px 6px rgb(165, 246, 233);
+  padding: 20px;
+  color: transparent;
+  background-clip: text;
+  background-image: linear-gradient(90deg, #cc55ff 0%, #fde978 100%);
+}
+.centerBox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+}
+.timeBox {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 20px;
+}
+#addCount {
+  font-size: 30px;
+  margin-top: 20px;
+}
+.plusGap {
+  display: flex;
+  justify-content: space-evenly;
+}
+.span {
+  font-size: 60px;
+  padding: 10px 8px;
+  width: 30px;
+  border-radius: 8px;
+  color: transparent;
+  background-clip: text;
+  background-image: linear-gradient(90deg, #66c1f9 0%, #01d66c 100%);
+}
+.plustime {
+  padding: 4px 2px;
+  text-align: center;
+  font-size: 18px;
+  width: 80px;
+  border: 2px solid rgb(100, 246, 197);
+  border-radius: 12px;
+  color: transparent;
+  background-clip: text;
+  background-image: linear-gradient(90deg, #ffda08 0%, #cf45e7 100%);
+}
+.plustime:hover {
+  background-color: rgb(100, 246, 197);
+  color: white;
+}
+.plustime:active {
+  background-color: aquamarine;
+  color: black;
+}

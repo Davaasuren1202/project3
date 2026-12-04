@@ -8,6 +8,7 @@
   </head>
   <body>
     <div><h1 id="world-time"></h1></div>
+    <div><h1></h1></div>
     <input id="secInput" type="number" />
     <h1 id="addCount">0 DAY 00 : 00 : 00</h1>
     <button onclick="startTime()">start</button>
@@ -79,24 +80,6 @@
       //   }, 1000);
       // };
 
-      // const now = new Date();
-
-      // let worldHours = String(now.getHours()).padStart(2, "0");
-      // let worldMinutes = String(now.getMinutes()).padStart(2, "0");
-      // let worldSeconds = String(now.getSeconds()).padStart(2, "0");
-      // //   let milliseconds = String(now.getMilliseconds()).padStart(3, "0");
-
-      // setInterval(() => {
-      //   const now = new Date();
-
-      //   worldHours = String(now.getHours()).padStart(2, "0");
-      //   worldMinutes = String(now.getMinutes()).padStart(2, "0");
-      //   worldSeconds = String(now.getSeconds()).padStart(2, "0");
-      //   // milliseconds = String(now.getMilliseconds()).padStart(3, "0");
-
-      //   worldTime.textContent = `${"World Time "}:${worldHours}:${worldMinutes}:${worldSeconds}`;
-      // }, 1000);
-
       let hours = 0;
       let minutes = 0;
       let seconds = 0;
@@ -139,50 +122,6 @@
       const plusFiveMin = () => {
         getNum += 60 * 5;
       };
-      // let hours = 0;
-      // let minutes = 0;
-      // let seconds = 0;
-      // let days = 0;
-      // let getSeconds = Number(prompt("second oruul: "));
-      // let getMinutes = Number(prompt("minute oruul: "));
-      // let getHours = Number(prompt("tsag oruul: "));
-
-      // let countDown = () => {
-      //   if (getSeconds > 60) {
-      //     seconds = getSeconds % 60;
-      //     minutes = minutes + (getSeconds - seconds) / 60;
-      //   } else {
-      //     seconds = getSeconds;
-      //   }
-
-      //   if (getMinutes > 60) {
-      //     minutes = getMinutes % 60;
-      //     hours = hours + (getMinutes - minutes) / 60;
-      //   } else {
-      //     minutes = getMinutes;
-      //   }
-
-      //   if (getHours > 24) {
-      //     hours = getHours % 24;
-      //     days = days + (getHours - hours) / 24;
-      //   } else {
-      //     hours = getHours;
-      //   }
-      //   hours = String(hours).padStart(2, "0");
-      //   minutes = String(minutes).padStart(2, "0");
-      //   seconds = String(seconds).padStart(2, "0");
-      //   addNum.textContent =
-      //     days + " DAY" + " " + hours + " : " + minutes + " : " + seconds;
-      //   stop();
-      // };
-      // countDown();
-      // let interval = setInterval(countDown, 1000);
-
-      // const stop = () => {
-      //   if (getSeconds < 0) {
-      //     clearInterval(interval);
-      //   }
-      // };
     </script>
   </body>
 </html>

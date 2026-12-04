@@ -15,14 +15,14 @@ setInterval(() => {
   worldSeconds = String(now.getSeconds()).padStart(2, "0");
   // milliseconds = String(now.getMilliseconds()).padStart(3, "0");
 
-  worldTime.textContent = `${"World Time "}:${worldHours}:${worldMinutes}:${worldSeconds}`;
+  worldTime.textContent = `${"World Time : "}${worldHours}:${worldMinutes}:${worldSeconds}`;
 }, 1000);
 
 let hours = 0;
 let minutes = 0;
 let seconds = 0;
 let days = 0;
-let getTime = Number(prompt("min oruul : "));
+// let getTime = Number(prompt("min oruul : "));
 let getNum = getTime * 60;
 
 const countDown = () => {
@@ -37,8 +37,7 @@ const countDown = () => {
   minutes = String(minutes).padStart(2, "0");
   seconds = String(seconds).padStart(2, "0");
 
-  addNum.textContent =
-    days + " DAY" + " " + hours + " : " + minutes + " : " + seconds;
+  addNum.textContent = hours + " : " + minutes + " : " + seconds;
   stop();
 };
 const interval = setInterval(countDown, 1000);
